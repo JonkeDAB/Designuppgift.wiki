@@ -1,4 +1,4 @@
-# Dokumentation
+# Packet tracer
 
 ## Fysiska kablar
 * Router
@@ -30,3 +30,5 @@
 * Start IP: 172.16.0.45
 * Subnet Mask: 255.255.0.0
 * Antal enheter: 512
+
+# Windows Server
