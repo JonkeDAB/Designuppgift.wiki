@@ -40,3 +40,14 @@
 5. godkänn
 6. välj standard, skrivbordsmiljö
 7. installera
+8. Lösenord: Elochenergi@123
+
+## AD installation
+1. Öppna Server manager, hantera
+2. Lägg till roller och funktioner
+3. Rollbaserad eller funktionsbaserad installation
+4. välj en server i serverpoolen
+5. Lägg till "Active Directory Domain Services"
+6. Hoppa över Funktionssidan
+7. Kryssa "Starta om målservern automatiskt om det behövs"
+8. Installera
