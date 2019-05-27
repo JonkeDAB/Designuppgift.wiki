@@ -47,7 +47,15 @@
 2. Lägg till roller och funktioner
 3. Rollbaserad eller funktionsbaserad installation
 4. välj en server i serverpoolen
-5. Lägg till "Active Directory Domain Services"
+5. Lägg till "Active Directory Domain Services" och "DNS-Server"
 6. Hoppa över Funktionssidan
 7. Kryssa "Starta om målservern automatiskt om det behövs"
 8. Installera
+
+## AD Konfiguration
+1. Klicka på flaggan uppe till höger i Server Manager
+2. Befordra den här servern till en domänkontrollant
+3. Lägg till en ny skog, namnge skogen OBS! Använd en punkt
+4. Sätt ett lösenord, Elochenergi@123
+5. Välj NetBIOS-Domännamn - VIKTORS
+6. Installera
