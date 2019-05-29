@@ -1,0 +1,32 @@
+# Packet tracer
+
+## Fysiska kablar
+* Router
+1. Gig0/0 -> Core Switch Gig0/1
+* Core Switch
+1. Gig0/2 -> Switch Gig0/2
+2. Fa0/1  -> Server0 Fa0
+3. Fa0/2  -> Server1 Fa1
+* Switch 
+1. Fa0/1 -> AP0
+2. Fa0/2 -> PC0 Fa0
+3. Fa0/3 -> PC1 Fa0
+4. Fa0/4 -> AP1
+5. Fa0/5 -> AP2
+6. Fa0/6 -> Printer0
+7. Fa0/7 -> PC2
+
+## IP Konfiguration
+* Router	- 172.16.0.1
+* Switch	- 172.16.0.2 - 172.16.0.5
+* Server	- 172.16.0.6 - 172.16.0.7
+* Accesspunkt	- 172.16.0.8 - 172.16.0.12 Pass phrase: Elochenergi@123
+* Skrivare	- 172.16.0.13 - 172.16.0.23
+* Övrigt        - 172.16.0.24 - 172.16.0.44
+* DHCP Server0	- 172.16.0.45 - 172.16.1.254
+
+## DHCP inställningar
+* Default Gateway: 172.16.0.1
+* Start IP: 172.16.0.45
+* Subnet Mask: 255.255.0.0
+* Antal enheter: 512
