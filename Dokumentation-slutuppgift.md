@@ -81,4 +81,5 @@
 * Antal felaktiga inloggningsförsök: 10
 * Återställ antal misslyckade inloggningsförsök: 30 (min)
 * Kontot kommer att låsas tills en administratör manuellt låser upp kontot
-6. Spara
+6. Lägg till... Skriv "Domänanvändare", kontrollera namn, blir det understruket så funkar det.
+7. Spara
