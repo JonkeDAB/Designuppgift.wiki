@@ -7,6 +7,7 @@
 1. Gig0/2 -> Switch Gig0/2
 2. Fa0/1  -> Server0 Fa0
 3. Fa0/2  -> Server1 Fa1
+4. Fa0/2  -> Wireless controller Gig1
 * Switch 
 1. Fa0/1 -> AP0
 2. Fa0/2 -> PC0 Fa0
@@ -30,3 +31,10 @@
 * Start IP: 172.16.0.45
 * Subnet Mask: 255.255.0.0
 * Antal enheter: 512
+
+## AAA Server
+Server 0
+* Client name: Viktors Vinklar
+* Secret: Elochenergi@123
+* Client IP: 172.16.0.24
+* Server type: Radius
