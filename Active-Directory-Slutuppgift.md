@@ -18,7 +18,7 @@
 
 ## AD Uppbyggnad
 1. Inne i Server Manager, klicka verktyg upp till höger och öppna AD Administrationscenter
-2. På väster sida högerklickar du på det som slutar på (lokal) - I mitt fall "Viktors (lokal)". Välj nytt och organisational Unit (OU). Namnge - I mitt fall gjorde jag tre stycken, Umeå, Järle och Övertorneå.
+2. På väster sida högerklickar du på det som slutar på (lokal) - I mitt fall "Viktors (lokal)". Välj nytt och organisational Unit (OU). Namnge - I mitt fall gjorde jag tre stycken, Umeå, Järle och Övertorneå. Kryssa även i rutan för skydd mot borttagning.
 3. Gå in i det ny OU. Högerklicka och skapa tre nya grupper, Admin (plats), Arkitekt (plats) och Ekonomi (plats). platsen bytes ut mot Umeå, Järle och Övertorneå i mitt fall. Gör samma i alla OU.
 
 ## Lösenordspolicy
