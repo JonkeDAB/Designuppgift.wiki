@@ -70,7 +70,8 @@
 2. system
 3. Password settings container
 4. Högerklicka och gå in i lösenordsinställningar
-5. *  minsta Lösenordslängd: 10
+5. 
+*  minsta Lösenordslängd: 10
 * Nyligen använda lösenord får inte användas: 5
 * Lösenord måste uppfylla krav på komplexitet: Ja
 * Lagra lösenord med omvändbar kryptering: Nej
